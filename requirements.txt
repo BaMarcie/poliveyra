@@ -1,0 +1,5 @@
+streamlit
+chromadb
+anthropic
+openpyxl
+python-docx

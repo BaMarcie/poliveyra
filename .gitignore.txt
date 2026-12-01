@@ -1,0 +1,4 @@
+policy_store/
+__pycache__/
+.streamlit/secrets.toml
+*_results.xlsx
